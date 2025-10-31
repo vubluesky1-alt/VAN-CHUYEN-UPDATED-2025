@@ -1,0 +1,5 @@
+{
+  "name": "QUẢN LÝ VẬN CHUYỂN BSC 11.2025",
+  "description": "Một ứng dụng để quản lý các yêu cầu vận chuyển nội bộ tại BSC, cho phép tạo, xem, sửa, xóa và xuất dữ liệu các đơn hàng vận chuyển.",
+  "requestFramePermissions": []
+}
